@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#34306b"/>
+  <!-- An exam page with lines and a gold check mark -->
+  <rect x="136" y="96" width="240" height="320" rx="22" fill="#eceaf6"/>
+  <rect x="176" y="150" width="160" height="16" rx="8" fill="#a9a4d0"/>
+  <rect x="176" y="194" width="160" height="16" rx="8" fill="#a9a4d0"/>
+  <rect x="176" y="238" width="110" height="16" rx="8" fill="#a9a4d0"/>
+  <path d="M196 318 l40 40 l86 -96" fill="none" stroke="#f2b84b" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

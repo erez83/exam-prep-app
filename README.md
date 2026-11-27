@@ -1,2 +1,1 @@
-# exam-prep-app
-Built files of a study app
+Built files of a study app. Source is kept elsewhere.
